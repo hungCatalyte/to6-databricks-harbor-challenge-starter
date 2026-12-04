@@ -153,9 +153,8 @@ three CSVs: run the notebook top to bottom on the pinned inputs (install and set
 then sections 1-6); the exports are written by section 3 and the decision cell 4b straight from
 the arrays used to evaluate and serve, at full score precision.
 
-Notebook source commit SHA: [fill in at the final commit — commit the finished notebook before
-the evidence run, then paste the full SHA here].
+Notebook source commit SHA: `e989395dd6558cabb5adf9830844c3b486de541b` (the `main`
+commit holding the finished notebook source, this report and the exports).
 
 What could not be checked: the 2024 list has no outcomes yet, so its quality cannot be measured
-until examinations close; the cause of the groups A/B selection gap; and the notebook source commit SHA is
-pending the final commit.
+until examinations close; and the cause of the groups A/B selection gap.
